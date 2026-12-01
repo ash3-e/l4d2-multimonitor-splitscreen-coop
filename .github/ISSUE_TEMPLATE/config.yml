@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/ash3-e/l4d2-multimonitor-splitscreen-coop/security/advisories/new
+    about: Report vulnerabilities privately, not as a public issue.

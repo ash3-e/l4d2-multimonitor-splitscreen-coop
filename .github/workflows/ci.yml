@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the launcher
+        shell: powershell
+        run: ./build.ps1 -NoDesktopCopy
+
+      - name: Check the PowerShell scripts parse
+        shell: powershell
+        run: |
+          $bad = 0
+          Get-ChildItem -Recurse -Filter *.ps1 | ForEach-Object {
+            $errs = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$null, [ref]$errs)
+            if ($errs) { $errs | ForEach-Object { Write-Host "$($_.Extent.File): $($_.Message)" }; $bad++ }
+          }
+          if ($bad) { exit 1 }
+
+  privacy:
+    # Fails the build if something that looks private slips into the repository.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for private-looking data
+        run: |
+          set -u
+          fail=0
+          check() { # description, pattern
+            if git grep -nIE "$2" -- . ':!.github/workflows/ci.yml'; then echo "::error::$1 found"; fail=1; fi
+          }
+          if git grep -nIE '7656119[0-9]{10}' -- . ':!.github/workflows/ci.yml' | grep -v 76561197960265728; then echo "::error::a Steam id64 found"; fail=1; fi   # ...except the public id64 offset constant
+          check "a MAC address"         '([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}'
+          # Private LAN addresses are only allowed as the documentation example 192.168.1.50.
+          if git grep -nIE '(192\.168|10\.[0-9]+|172\.(1[6-9]|2[0-9]|3[01]))\.[0-9]+\.[0-9]+' -- . ':!.github/workflows/ci.yml' | grep -v '192\.168\.1\.50'; then echo "::error::a private LAN address found"; fail=1; fi
+          check "a personal Windows profile path" 'C:\\Users\\[A-Za-z0-9._-]+'
+          exit $fail

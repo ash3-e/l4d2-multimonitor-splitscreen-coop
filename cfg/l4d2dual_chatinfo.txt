@@ -1,0 +1,20 @@
+// Printed in the in-game CHAT at the start of every level (also after a campaign change), about
+// 12 seconds after both players are in. One chat line per text line; lines starting with // are
+// skipped. Colours: {orange} {olive} {green} {white}. Keep lines short (the chat box wraps long ones).
+// ChatInfo=no in splitscreen.ini turns it off.
+{orange}==========  LEFT 4 MEOW  -  COMMANDS  ==========
+{olive}!cat {white}- gives you your cat, spawns it for non-host players, or makes it follow you again
+{olive}!cathelp {white}- help in chat
+{olive}!catlook {white}- 1 Tuxedo · 2 Orange · 3 Brown tabby · 4 Siamese · 5 Black · 6 White · 7 Russian Blue · 8 Calico · 9 Bengal · 10 Gray and white
+{olive}!catstay {white}- stays where it is (crouching next to it works too)
+{olive}!cathere {white}- goes where your crosshair points and waits there
+{olive}!catmeet {white}- your cat and the nearest player's cat meet to sniff and play
+{olive}!catpic {white}- photo mode: appears where you aim, facing you, and stays still (!cat ends it)
+{olive}!catattack {white}- AK47 on its side: shoots nearby infected in bursts (type again to put it away)
+{olive}!catbye {white}- removes your cat, also on the next maps (!cat brings it back)
+{olive}!sleep  !sniff  !stretch  !knead {white}- sleeps / sniffs / stretches / kneads while purring
+{olive}!tail  !roll  !yawn {white}- chases its tail / rolls belly up / yawns
+{olive}!catemotes {white}- 1 Stay/Follow · 2 Meow · 3 Knead · 4 Stretch · 5 Sniff · 6 Chase tail · 7 Roll over · 8 Yawn · 9 Sleep
+{olive}!catacc {white}- 1 Santa hat · 2 Witch hat · 3 Bat wings · 4 Sunglasses (each toggles) · 5 Remove all
+{orange}Menus: {white}type the command, then just the number within 30 s, or both at once: {olive}!catlook 2
+{orange}If you're incapacitated, your cat revives you by making biscuits.

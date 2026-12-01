@@ -1,0 +1,42 @@
+name: Bug report
+description: Something doesn't work (picker, controller, displays, audio, add-ons...)
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Read `launcher.log` before pasting it**: it can contain your LAN address, Steam account id and monitor names. Remove what you don't want public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Start the launcher, pick Dark Carnival...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Windows version, GPU, monitors (and how the second one is connected), controller and how it's connected, the L4D2 version, whether SudoVDA/Apollo is installed.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant lines of launcher.log
+      render: text
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which version?
+      options:
+        - Latest main
+        - A tagged release (say which below)
+    validations:
+      required: true

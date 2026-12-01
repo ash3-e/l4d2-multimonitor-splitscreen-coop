@@ -1,0 +1,38 @@
+# Allowlist: everything is ignored unless it is listed below. This keeps personal files
+# (settings, logs, backups of game files, builds, screenshots) out of the public repository.
+*
+
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/CHANGELOG.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/CODE_OF_CONDUCT.md
+!/TESTING.md
+!/build.ps1
+!/splitscreen.example.ini
+
+!/src/
+!/src/*.cs
+!/cfg/
+!/cfg/*.cfg
+!/cfg/*.txt
+!/steam-input/
+!/steam-input/*.vdf
+!/tools/
+!/tools/*.ps1
+!/docs/
+!/docs/*.md
+!/.github/
+!/.github/**
+
+# Never, even if someone widens the rules above:
+splitscreen.ini
+launcher.log
+*.exe
+*.exe.home
+*.exe.old
+/backup/
+/backup-build/
