@@ -41,6 +41,6 @@ jobs:
           if git grep -nIE '7656119[0-9]{10}' -- . ':!.github/workflows/ci.yml' | grep -v 76561197960265728; then echo "::error::a Steam id64 found"; fail=1; fi   # ...except the public id64 offset constant
           check "a MAC address"         '([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}'
           # Private LAN addresses are only allowed as the documentation example 192.168.1.50.
-          if git grep -nIE '(192\.168|10\.[0-9]+|172\.(1[6-9]|2[0-9]|3[01]))\.[0-9]+\.[0-9]+' -- . ':!.github/workflows/ci.yml' | grep -v '192\.168\.1\.50'; then echo "::error::a private LAN address found"; fail=1; fi
+          if git grep -nIE '\b(192\.168|10\.[0-9]+|172\.(1[6-9]|2[0-9]|3[01]))\.[0-9]+\.[0-9]+\b' -- . ':!.github/workflows/ci.yml' | grep -v '192\.168\.1\.50'; then echo "::error::a private LAN address found"; fail=1; fi
           check "a personal Windows profile path" 'C:\\Users\\[A-Za-z0-9._-]+'
           exit $fail
