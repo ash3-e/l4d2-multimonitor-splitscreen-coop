@@ -58,7 +58,14 @@ Then:
 
 If player 2 doesn't appear, press **F9** yourself and read `launcher.log`.
 
-Command line: `"L4D2 Co-Op Mod.exe" --campaign l4d2-dark-carnival` (or `--map c2m1_highway`) skips the picker and reuses your last survivors.
+To skip the picker and reuse your last survivors, run either command in PowerShell from the folder containing the built launcher.
+
+```powershell
+& '.\L4D2 Co-Op Mod.exe' --campaign l4d2-dark-carnival
+& '.\L4D2 Co-Op Mod.exe' --map c2m1_highway
+```
+
+The Desktop copy reads the neighboring `L4D2 Co-Op Mod.exe.home` file to locate the checkout’s configuration and assets. If you move the checkout, rerun `.\build.ps1` in its new folder to refresh that path.
 
 ## Configuration
 
