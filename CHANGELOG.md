@@ -8,6 +8,7 @@ All notable changes to this project. Dates are when the change was made and veri
 - **Survivor select** for both players after campaign and difficulty, with confirmation and valid-pair rules (no duplicates; the right four survivors for the campaign). Picks are applied in game on every map and survive auto-continue across Left 4 Dead / Left 4 Dead 2. Controller input in the picker (`src/PadInput.cs`). Setting: `SurvivorPick`.
 - `build.ps1` is portable: it builds next to itself, creates `splitscreen.ini` from `splitscreen.example.ini`, finds the game's icon in any Steam library, and writes a `<exe>.home` file beside the Desktop copy.
 - Public repository documentation: README, `docs/`, CONTRIBUTING, SECURITY, issue and PR templates, CI.
+- `SessionAddons` default now also loads the Skramz Castle Slaughterpark music mods and seven custom campaigns (Cold Front, Buried Deep, Suicide Blitz 2, Day Break, Dark Carnival Remix, Back To School, Dead before Dawn DC). Matching Workshop collection: "L4D2 Splitscreen Co-Op - Full Mod Set".
 
 ### Changed
 - The launcher's home folder is resolved at run time (`L4D2_SPLITSCREEN_HOME`, the exe's own folder, or the `<exe>.home` file) instead of a hard-coded path.
