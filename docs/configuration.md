@@ -23,7 +23,7 @@ A blank value means "auto-detect" or "off", as each entry says. This page is gen
 | [`OverscanBottom`](#overscanbottom) | `0` |
 | [`CrtCrosshairThickness`](#crtcrosshairthickness) | `3` |
 | [`CrtCrosshairOpacity`](#crtcrosshairopacity) | *(blank)* |
-| [`SessionAddons`](#sessionaddons) | `394563548,395091611,398550131,398574648,400952970,400953779,400955573,400967056,400967562,403687394,406270780,563723247,563729342,745353066,2319317021,3829022697` |
+| [`SessionAddons`](#sessionaddons) | `394563548,395091611,398550131,398574648,400952970,400953779,400955573,400967056,400967562,403687394,406270780,563723247,563729342,745353066,2319317021,3829022697,3847588927,3847688777,3847732454` |
 | [`HideSubtitles`](#hidesubtitles) | `yes` |
 | [`HideChat`](#hidechat) | `no` |
 | [`ChatInfo`](#chatinfo) | `yes` |
@@ -239,7 +239,7 @@ Opacity 0-255. Blank = your game setting (cl_crosshair_alpha, your own crosshair
 
 ### `SessionAddons`
 
-Default: `394563548,395091611,398550131,398574648,400952970,400953779,400955573,400967056,400967562,403687394,406270780,563723247,563729342,745353066,2319317021,3829022697`
+Default: `394563548,395091611,398550131,398574648,400952970,400953779,400955573,400967056,400967562,403687394,406270780,563723247,563729342,745353066,2319317021,3829022697,3847588927,3847688777,3847732454`
 
 ```text
 Add-ons loaded during splitscreen sessions (Workshop IDs). For the session,
@@ -254,7 +254,9 @@ map, Workshop add-ons only appear once the game's own Workshop sync runs).
 Default: the L4D1 viewmodel animation packs - SMG, Rifle, Autoshotgun (x2),
 Silenced SMG, Pump shotgun (x2), Pistol, Chrome shotgun, First Aid Kit,
 Autoshotgun (Spas), Desert SCAR, AK-47, Deagle - plus "MP5 on 'L4D 1+2'
-Remixed Animations" and Left 4 Meow (3829022697: a cat companion; non-host players type !cat in chat).
+Remixed Animations", Left 4 Meow (3829022697: a cat companion; non-host players type !cat in chat),
+and the Skramz Castle Slaughterpark music mods (3847588927 concert finale,
+3847688777 jukebox, 3847732454 finale escape).
 ```
 
 ### `HideSubtitles`

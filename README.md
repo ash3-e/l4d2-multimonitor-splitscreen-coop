@@ -76,7 +76,7 @@ All settings live in `splitscreen.ini` (your private copy; git ignores it), each
 | `PlayerFov` | `100` | Field of view on both screens |
 | `SurvivorPick` | `yes` | `yes` = pick survivors each launch, `last` = reuse last picks, `no` = off |
 | `AutoNextCampaign` | `yes` | Move to the next campaign after a finale |
-| `SessionAddons` | viewmodel packs + Left 4 Meow | The only Workshop add-ons loaded for a session |
+| `SessionAddons` | viewmodel packs, Left 4 Meow, Slaughterpark music | The only Workshop add-ons loaded for a session |
 | `Overscan*` | `0` | Margins (%) around the second screen's picture; adjust live with Ctrl+Alt+arrows |
 | `AudioOnBoth` | blank | Playback devices that should each play the game's sound |
 | `LanServer` | `yes` | Let a third player join over the LAN |
